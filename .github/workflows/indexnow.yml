@@ -1,0 +1,36 @@
+name: Notify IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'sitemap.xml'
+      - '36bb2262cb875b2c993101e1f5d53eed.txt'
+  workflow_dispatch:
+    inputs:
+      submit_all:
+        description: 'Submit the complete sitemap (initial launch or major migration only)'
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out published source
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Submit changed canonical URLs once live
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          SUBMIT_ALL: ${{ inputs.submit_all }}
+        run: python3 .github/scripts/indexnow.py
