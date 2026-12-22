@@ -9,6 +9,7 @@
 - [WCAG supported checks and manual review](https://everyslide.co.uk/guides/wcag-coverage-matrix/)
 - [Research and evidence](https://everyslide.co.uk/guides/presentation-accessibility-research/)
 - [Release history](https://chris210.github.io/OpenUXTools/updates/every-slide/)
+- [Open UX Tools on Facebook](https://www.facebook.com/OpenUXtools)
 
 ## Tools
 
