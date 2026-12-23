@@ -61,27 +61,29 @@
 .es-page .es-text-link:hover{text-decoration:underline}
 .es-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.6rem;margin-block:1.45rem .85rem}
 .es-section{padding-block:clamp(4rem,8vw,7.5rem)}
-.es-section-heading{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:end;gap:1.5rem 3rem;margin-bottom:2.5rem}
+/* Two-column rows share one gap, so every right column starts at the same edge as the After slide. */
+.es-page{--es-column-gap:clamp(1.2rem,3vw,3rem)}
+.es-section-heading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:1.5rem var(--es-column-gap);margin-bottom:2.5rem}
 .es-section-heading h2{margin:0}
 .es-section-heading p{font-size:1.22rem;color:var(--es-muted);margin:0;line-height:1.5}
 .es-section-heading .es-text-link{margin-top:.75rem}
 
 .es-hero{padding-top:clamp(1.75rem,3vw,2.75rem);padding-bottom:clamp(1.75rem,4vw,3.5rem)}
-.es-hero-heading{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:.65rem 3rem;align-items:end;margin-bottom:2.6rem}
+.es-hero-heading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem var(--es-column-gap);align-items:end;margin-bottom:2.6rem}
 .es-home .es-hero h1{font-size:clamp(4rem,7.35vw,7.15rem);line-height:.99;letter-spacing:-.063em;margin:0;font-weight:680}
 .es-hero-intro{padding-bottom:.12rem}
 .es-hero-intro .es-lead{font-size:clamp(1.24rem,2vw,1.55rem);color:var(--es-text);max-width:34ch;margin:0}
 .es-hero-intro .es-note{margin:0}
 .es-comparison{margin:0}
-.es-stage{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.2rem,3vw,3rem);padding:clamp(1.5rem,4vw,3.75rem);background:radial-gradient(ellipse at 76% 100%,#293b6b 0%,#172238 39%,#111622 80%);border-radius:1.8rem;isolation:isolate;overflow:hidden}
+.es-stage{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--es-column-gap);padding:clamp(1.5rem,4vw,3.75rem);background:radial-gradient(ellipse at 76% 100%,#293b6b 0%,#172238 39%,#111622 80%);border-radius:1.8rem;isolation:isolate;overflow:hidden}
 .es-stage-item{min-width:0}
 .es-page .es-stage-label{color:#e0e6f3;font-size:1rem;font-weight:700;margin:0 0 .8rem}
 .es-slide{display:block;width:100%;height:auto;border-radius:.6rem;box-shadow:0 25px 50px rgba(0,0,0,.23)}
 .es-comparison figcaption{color:var(--es-muted);font-size:.93rem;line-height:1.5;margin:.9rem .1rem 0;max-width:88ch}
 
 .es-features{padding-top:clamp(3rem,5vw,5rem)}
-.es-feature-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
-.es-feature-panel{display:flex;flex-direction:column;justify-content:space-between;background:var(--es-band);border-radius:1.5rem;min-width:0;padding:clamp(1.6rem,3.5vw,3.2rem)}
+.es-feature-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem var(--es-column-gap)}
+.es-feature-panel{display:flex;flex-direction:column;background:var(--es-band);border-radius:1.5rem;min-width:0;padding:clamp(1.6rem,3.5vw,3.2rem)}
 .es-feature-blue{background:var(--es-tint)}
 .es-page .es-feature-number{font-family:var(--es-display);font-weight:650;letter-spacing:-.075em;font-size:clamp(4.7rem,8vw,7.6rem);line-height:1;margin:0 0 .45rem;color:var(--es-accent)}
 .es-feature-intro h3{font-size:clamp(1.6rem,2.35vw,2.35rem);max-width:16ch;min-height:2.2em;margin-bottom:2.1rem}
@@ -128,7 +130,7 @@
 .es-file-lock{position:absolute;right:-16%;bottom:5%;width:58%;aspect-ratio:1;border-radius:25%;background:#2b65d7;display:grid;place-items:center;box-shadow:0 10px 22px #14264e80;transform:rotate(9deg)}
 .es-file-lock i{display:block;width:42%;height:30%;background:#fff;border-radius:15%;position:relative;margin-top:12%}
 .es-file-lock i:before{content:"";position:absolute;left:16%;bottom:92%;width:68%;height:90%;border:solid #fff;border-width:.27rem .27rem 0;border-radius:1rem 1rem 0 0}
-.es-open-source{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3rem;align-items:start;padding-top:4.5rem}
+.es-open-source{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem var(--es-column-gap);align-items:start;padding-top:4.5rem}
 .es-open-source h2{margin:0}
 .es-open-source p{color:var(--es-muted);font-size:1.2rem}
 
@@ -207,7 +209,7 @@
  .es-header nav{gap:0}
  .es-header nav a{padding-inline:.45rem}
  .es-home .es-hero h1{font-size:clamp(3.5rem,7.5vw,5.8rem)}
- .es-hero-heading{gap:.9rem 1.75rem;align-items:start}
+ .es-hero-heading{row-gap:.9rem;align-items:start}
  .es-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:50rem){
