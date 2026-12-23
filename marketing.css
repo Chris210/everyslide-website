@@ -66,7 +66,7 @@
 .es-section-heading p{font-size:1.22rem;color:var(--es-muted);margin:0;line-height:1.5}
 .es-section-heading .es-text-link{margin-top:.75rem}
 
-.es-hero{padding-top:clamp(3.2rem,6vw,6rem);padding-bottom:clamp(1.75rem,4vw,3.5rem)}
+.es-hero{padding-top:clamp(1.75rem,3vw,2.75rem);padding-bottom:clamp(1.75rem,4vw,3.5rem)}
 .es-hero-heading{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:.65rem 3rem;align-items:end;margin-bottom:2.6rem}
 .es-home .es-hero h1{font-size:clamp(4rem,7.35vw,7.15rem);line-height:.99;letter-spacing:-.063em;margin:0;font-weight:680}
 .es-hero-intro{padding-bottom:.12rem}
@@ -234,7 +234,7 @@
  .es-header nav{gap:0 .2rem}
  .es-header nav a{font-size:.96rem;padding-inline:.42rem}
  .es-home .es-hero h1{font-size:clamp(3rem,12vw,4.7rem);line-height:1.04;letter-spacing:-.05em}
- .es-hero{padding-top:2.6rem}
+ .es-hero{padding-top:1.25rem}
  .es-stage{grid-template-columns:1fr;gap:1.4rem;border-radius:1.2rem;padding:1.15rem}
  .es-stage-label{font-size:.95rem}
  .es-feature-layout,.es-grid,.es-directory-group .es-grid,.es-steps,.es-privacy{grid-template-columns:1fr}
