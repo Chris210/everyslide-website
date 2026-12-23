@@ -211,8 +211,6 @@ h2 .es-stat{font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:-.0
 .es-left .es-stat{display:block;font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
 .es-section-heading .es-left{font-family:var(--es-display);font-weight:650;font-size:1.6rem;color:var(--es-text);margin-bottom:1rem}
 .es-left .es-stat{color:var(--es-muted)}
-.es-closeup{aspect-ratio:667/147;overflow:hidden;margin-top:.8rem;border-radius:.6rem;background:#fff}
-.es-closeup img{display:block;width:166.6%;max-width:none;height:auto;margin:-19.6% 0 0 -3.3%}
 .es-changes{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin:.9rem 0 0;padding:0;list-style:none;font-weight:700}
 .es-changes li:before{content:"✓ ";color:var(--es-muted)}
 .es-page .es-send{display:none}
