@@ -111,6 +111,9 @@
 .es-step-number{display:block;color:var(--es-accent);font-size:1.12rem;font-weight:700;margin-bottom:1.2rem;font-variant-numeric:tabular-nums}
 .es-steps h3{font-size:clamp(1.75rem,3vw,2.65rem)}
 .es-steps p{margin:0;color:var(--es-muted)}
+.es-steps li{display:grid;grid-template-rows:subgrid;grid-row:span 4;gap:0}
+.es-step-shot{display:flex;align-items:center;justify-content:center;aspect-ratio:3/2;margin-top:1.5rem;padding:.85rem;background:#fff;border:1px solid var(--es-border);border-radius:.9rem;overflow:hidden}
+.es-step-shot img{display:block;width:100%;height:100%;object-fit:contain}
 .es-trust{padding-bottom:2rem}
 .es-privacy{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:clamp(1.7rem,5vw,4.75rem);background:#151e31;color:#fff;border-radius:1.65rem;overflow:hidden}
 .es-privacy-copy h2{font-size:clamp(2.6rem,5.2vw,5rem);letter-spacing:-.045em;line-height:1.04;margin-bottom:1.5rem}
@@ -186,6 +189,13 @@
 .es-table table{width:100%;border-collapse:collapse;min-width:34rem;background:var(--es-surface);font-size:1rem}
 .es-table td,.es-table th{text-align:start;vertical-align:top;border:1px solid var(--es-border);padding:.8rem}
 .es-table thead{background:var(--es-band)}
+.es-figure{margin:1.75rem 0 2.25rem}
+.es-figure figcaption{color:var(--es-muted);font-size:1rem;line-height:1.5;margin-top:.8rem}
+.es-figure-shot img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--es-border);border-radius:.9rem}
+.es-figure-shot img:not([src*="app-preview"]){padding:clamp(.6rem,2vw,1.1rem)}
+.es-prose .es-split{grid-template-columns:repeat(2,minmax(0,1fr))}
+.es-prose .es-split .es-stage-item:first-child{grid-column:1/-1}
+.es-stage-compact{padding:clamp(1rem,2.5vw,1.75rem);gap:clamp(.9rem,2vw,1.5rem);border-radius:1.2rem}
 .es-guide-cta{background:var(--es-tint);border:0;padding:clamp(1.5rem,4vw,2.5rem);margin-block:2.5rem;border-radius:1.3rem}
 .es-guide-cta h2,.es-related h2{font-size:1.8rem;letter-spacing:-.025em}
 .es-guide-cta p{margin-bottom:1.2rem}
@@ -219,7 +229,7 @@
  .es-feature-intro h3{min-height:0}
 }
 @media(max-width:37rem){
- .es-split{grid-template-columns:1fr}
+ .es-split,.es-prose .es-split{grid-template-columns:1fr}
  .es-container{width:calc(100% - 2rem)}
  .es-page .es-brand{font-size:1.13rem}
  .es-mark{width:1.85rem;height:1.85rem}
