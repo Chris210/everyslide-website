@@ -277,6 +277,24 @@ h2 .es-stat{font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:-.0
  .es-header .es-button{flex:1 1 auto}
  .es-home .es-hero h1{font-size:3rem}
 }
+/* Squircle (continuous) corners on the large panels and the lock tile, to match
+ * the Mac app. A CSS squircle looks squarer than a round corner of the same
+ * radius, so each radius is about 1.84 times the one above; that puts the
+ * middle of the curve in the same place. Browsers without corner-shape keep
+ * the round corners. */
+@supports(corner-shape:squircle){
+ .es-stage,.es-feature-panel,.es-privacy,.es-final-inner,.es-guide-cta,.es-file-lock{corner-shape:squircle}
+ .es-stage{border-radius:3.3rem}
+ .es-feature-panel{border-radius:2.75rem}
+ .es-privacy{border-radius:3.05rem}
+ .es-final-inner{border-radius:2.85rem}
+ .es-guide-cta{border-radius:2.4rem}
+ .es-stage-compact{border-radius:2.2rem}
+ .es-file-lock{border-radius:46%}
+ @media(max-width:37rem){
+  .es-stage,.es-feature-panel,.es-privacy{border-radius:2.2rem}
+ }
+}
 @media(prefers-color-scheme:dark){
  .es-page{
    --es-bg:#10141e;--es-surface:#1c2330;--es-text:#f1f3f7;--es-muted:#c0c7d3;--es-accent:#a2c4ff;--es-accent-fill:#386bd2;--es-on-accent:#fff;--es-border:#526073;--es-band:#1b2330;--es-tint:#202f4c;--es-focus:#a2c4ff
