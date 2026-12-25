@@ -219,6 +219,7 @@ h2 .es-stat{font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:-.0
 .es-resources-heading{align-items:start;margin-bottom:0}
 .es-resources-heading .es-note{font-size:1rem}
 .es-templates{padding-bottom:clamp(4rem,8vw,7.5rem)}
+.es-templates-intro{color:var(--es-muted);margin:0 0 2rem;max-width:60ch}
 .es-template{border-top:1px solid var(--es-border);padding-block:1.75rem 3.25rem}
 .es-template-text,.es-template-slides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem var(--es-column-gap)}
 .es-template-text{margin-bottom:1.5rem}
