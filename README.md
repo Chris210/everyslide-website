@@ -4,6 +4,10 @@ Official marketing site and presentation accessibility knowledge centre for the 
 
 This is a static site only, not a browser-based accessibility checker. The app and release feed stay in [OpenUXTools](https://github.com/Chris210/OpenUXTools/tree/main/tools/accessible-slides); do not move the [release/update URL](https://chris210.github.io/OpenUXTools/updates/every-slide/).
 
+## Slide templates
+
+`downloads/everyslide-templates.zip` is offered on the Resources page and opened by Tools › Download Slide Templates in the Mac app, so keep its address. Build it in OpenUXTools with `tools/accessible-slides/templates/source/build.sh`; do not edit it here. The zip and the pictures in `screenshots/templates/` are © 2026 Christopher J. Parker under CC BY-NC 4.0 with an extra permission (see `LICENSE.txt` in the zip). They are not covered by LICENSE-DOCS.
+
 ## Deployment and maintenance
 
 GitHub Pages serves the root of the main branch (no Jekyll build). All 37 guide articles and directory were migrated from OpenUXTools at commit `25b38da1c8a935a4fe08889caeedddd10c6b8fe0`. Keep guide text and documented capabilities consistent with the upstream Markdown in `docs/accessibility/` when editing; this repository is the production marketing site once the domain is connected. Update guide directory, structured data, sitemap and llms.txt when adding guides. Report app issues in the original repository. Website download links still point to Gumroad with distinct UTM tags.
