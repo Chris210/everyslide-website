@@ -5,6 +5,7 @@
 - [Official EverySlide website](https://everyslide.co.uk/)
 - [Download EverySlide](https://openuxtools.gumroad.com/l/EverySlide)
 - [Source and documented capabilities](https://github.com/Chris210/OpenUXTools/tree/main/tools/accessible-slides)
+- [Resources: five free slide templates](https://everyslide.co.uk/resources/): .pptx and .odp, designed to WCAG 2.2 AAA, CC BY-NC 4.0
 - [Guide collection](https://everyslide.co.uk/guides/)
 - [WCAG supported checks and manual review](https://everyslide.co.uk/guides/wcag-coverage-matrix/)
 - [Research and evidence](https://everyslide.co.uk/guides/presentation-accessibility-research/)
