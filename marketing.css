@@ -57,6 +57,12 @@
 .es-header .es-button{min-height:44px;padding:.55rem 1.12rem;font-size:.98rem;white-space:nowrap}
 .es-page .es-secondary{background:transparent;color:var(--es-accent)}
 .es-page .es-secondary:hover{background:var(--es-tint);color:var(--es-accent);border-color:var(--es-accent)}
+/* platform.js adds .es-not-mac, which swaps the main button: the Mac app is no use there. */
+.es-not-mac .es-page .es-mac{background:transparent;color:var(--es-accent)}
+.es-not-mac .es-page .es-mac:hover{background:var(--es-tint);color:var(--es-accent);border-color:var(--es-accent)}
+.es-not-mac .es-page .es-web{background:var(--es-accent-fill);color:var(--es-on-accent)}
+.es-not-mac .es-page .es-web:hover{background:#17469d;border-color:#17469d;color:#fff}
+.es-header-actions{display:flex;flex-wrap:wrap;gap:.5rem .65rem}
 .es-page .es-text-link{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;font-weight:700;line-height:1.35;text-decoration:none}
 .es-page .es-text-link:hover{text-decoration:underline}
 .es-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.6rem;margin-block:1.45rem .85rem}
@@ -191,6 +197,7 @@
 .es-guide-cta{background:var(--es-tint);border:0;padding:clamp(1.5rem,4vw,2.5rem);margin-block:2.5rem;border-radius:1.3rem}
 .es-guide-cta h2,.es-related h2{font-size:1.8rem;letter-spacing:-.025em}
 .es-guide-cta p{margin-bottom:1.2rem}
+.es-page .es-guide-cta .es-note{margin:0}
 .es-related li{margin:.6rem 0}
 .es-print-list{list-style:none;padding-inline-start:0!important}
 #editorial-note{border-top:1px solid var(--es-border);padding-top:1.5rem;max-width:75ch}
@@ -288,21 +295,22 @@ h2 .es-stat{font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:-.0
 .es-page .es-compare-heading{font-size:clamp(1.8rem,3vw,2.65rem);margin-top:2.5rem}
 .es-compare-prose h2,.es-compare-choose h2{font-size:clamp(1.8rem,3vw,2.65rem);margin-top:3.5rem}
 
+/* The six links and two buttons no longer fit on one line, so the links move below. */
+@media(max-width:73rem){
+ .es-header{position:static}
+ .es-header-inner{flex-wrap:wrap;justify-content:space-between}
+ .es-header nav{order:3;flex-basis:100%;justify-content:flex-start;gap:.1rem .65rem}
+ .es-page [id]{scroll-margin-top:1.5rem}
+}
 @media(max-width:64rem){
  .es-container{width:calc(100% - 3rem)}
  .es-header-inner{gap:.5rem 1rem}
- .es-header nav{gap:0}
- .es-header nav a{padding-inline:.45rem}
  .es-home .es-hero h1{font-size:clamp(2.7rem,5.2vw,3.4rem)}
  .es-page .es-list{grid-template-columns:repeat(2,minmax(0,1fr))}
  .es-hero-heading{row-gap:.9rem;align-items:start}
  .es-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:50rem){
- .es-header{position:static}
- .es-header-inner{flex-wrap:wrap;justify-content:space-between}
- .es-header nav{order:3;flex-basis:100%;justify-content:flex-start;gap:.1rem .65rem}
- .es-page [id]{scroll-margin-top:1.5rem}
  .es-hero-heading,.es-section-heading,.es-neuro-panel,.es-tables{grid-template-columns:1fr;gap:1.25rem}
  .es-home .es-hero h1{font-size:clamp(2.7rem,7.6vw,4rem)}
  .es-tables{gap:2.5rem}
@@ -327,6 +335,8 @@ h2 .es-stat{font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:-.0
 @media(max-width:37rem){
  .es-page .es-send{display:inline-flex}
  .es-page .es-see{display:none}
+ /* Stacked buttons start with the main one. The buttons do not depend on each other, so their order carries no meaning. */
+ .es-not-mac .es-actions .es-web{order:-1}
  .es-split,.es-prose .es-split{grid-template-columns:1fr}
  .es-container{width:calc(100% - 2rem)}
  .es-page .es-brand{font-size:1.13rem}
@@ -388,6 +398,7 @@ h2 .es-stat{font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:-.0
  }
  .es-stage{background:radial-gradient(ellipse at 80% 100%,#293c70 0%,#192339 45%,#202837 100%)}
  .es-privacy{background:#1b2944}
+ .es-not-mac .es-page .es-web:hover{background:#2453ab;border-color:#2453ab}
  .es-header .es-button:hover,.es-page .es-button:hover{background:#2453ab;border-color:#2453ab}
 }
 @media(prefers-contrast:more){
