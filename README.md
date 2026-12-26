@@ -14,7 +14,7 @@ If the web version gains or loses a feature, update the FAQ in `index.html` and 
 
 ## Navigation
 
-There is no build step, so the top bar and footer are repeated in every `index.html`. Change them in all of them together. The top bar has two buttons: **Check a deck** (`check/`) and **Download for Mac**. Download is the solid button on a Mac. `platform.js` adds `es-not-mac` to every other device, and `marketing.css` then makes Check a deck the solid one. The same pair, `es-web` and `es-mac`, is at the top of the home page and at the end of each guide and the Compare page.
+There is no build step, so the top bar and footer are repeated in every `index.html`. Change them in all of them together. The top bar has two buttons: **Check a deck** (`check/`) and **Download for Mac**. Download is the solid button on a Mac. `platform.js` adds `es-not-mac` to every other device, and `marketing.css` then makes Check a deck the solid one. The same pair, `es-web` and `es-mac`, is at the top and bottom of the home page and at the end of each guide and the Compare page.
 
 ## Slide templates
 
