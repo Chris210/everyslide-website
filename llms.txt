@@ -1,6 +1,6 @@
 # EverySlide — Open UX Tools
 
-> EverySlide makes the slides you already have easier to read. It is a free, open-source Mac app (macOS 14 or later) that checks a whole PowerPoint presentation, applies supported accessibility and neuroinclusive fixes, and saves a separate copy for the author to review. The original is never changed. A web version runs in the browser without uploading slides. It opens .pptx only, makes 15 of the 16 AA checks and cannot preview slides. Supported checks and fixes do not certify WCAG conformance.
+> EverySlide makes the slides you already have easier to read. It is a free, open-source Mac app (macOS 14 or later) that checks a whole PowerPoint presentation, applies supported accessibility and neuroinclusive fixes, and saves a separate copy for the author to review. The original is never changed. A web version runs in the browser without uploading slides. It opens .pptx only, makes 15 of the 16 AA checks, and shows the original slides but not the fixed copy. Supported checks and fixes do not certify WCAG conformance.
 
 - [Official EverySlide website](https://everyslide.co.uk/)
 - [EverySlide, PowerPoint’s checker and Grackle Office compared](https://everyslide.co.uk/compare/): price, platforms, fixes, reading order, neuroinclusive changes, privacy and sources
