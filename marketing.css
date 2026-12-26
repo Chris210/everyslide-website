@@ -153,6 +153,7 @@
 .es-final-inner img{width:4.5rem;height:4.5rem;margin:0 auto 1.5rem;display:block}
 .es-final-inner h2{font-size:clamp(2.25rem,4vw,4rem);margin-bottom:1rem}
 .es-final-inner p{margin:0 auto 1.25rem;color:var(--es-muted);font-size:1.25rem}
+.es-final-inner .es-actions{justify-content:center}
 .es-final-inner .es-note{margin:1rem auto 0}
 .es-footer{border-top:1px solid var(--es-border);padding-block:2rem;background:var(--es-bg)}
 .es-footer-inner{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;flex-wrap:wrap}
