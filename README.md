@@ -12,6 +12,10 @@ The workflow `.github/workflows/web-version.yml` runs once a day. It builds the 
 
 If the web version gains or loses a feature, update the FAQ in `index.html` and `privacy/index.html` too.
 
+## Navigation
+
+There is no build step, so the top bar and footer are repeated in every `index.html`. Change them in all of them together. The top bar has two buttons: **Check a deck** (`check/`) and **Download for Mac**. Download is the solid button on a Mac. `platform.js` adds `es-not-mac` to every other device, and `marketing.css` then makes Check a deck the solid one. The same pair, `es-web` and `es-mac`, is at the top of the home page and at the end of each guide and the Compare page.
+
 ## Slide templates
 
 `downloads/everyslide-templates.zip` is offered on the Resources page and opened by Tools › Download Slide Templates in the Mac app, so keep its address. Build it in OpenUXTools with `tools/accessible-slides/templates/source/build.sh`; do not edit it here. The zip and the pictures in `screenshots/templates/` are © 2026 Christopher J. Parker under CC BY-NC 4.0 with an extra permission (see `LICENSE.txt` in the zip). They are not covered by LICENSE-DOCS.
