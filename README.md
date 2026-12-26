@@ -24,7 +24,9 @@ Update this site each time a new version goes live in the Mac update feed. Descr
 2. Update the check and adjustment counts. Count what the app shows at level AA; background colour is only in Settings, so leave it out. The counts are in `index.html`, `llms.txt`, `guides/index.html` and the guides (search for the old numbers).
 3. Update `softwareVersion` in the structured data in `index.html`.
 4. Update any guide or FAQ that the release makes out of date, with its date and `sitemap.xml`. Make the same change to the Markdown guide in OpenUXTools.
-5. If the screens changed, capture the screenshots again on a Mac.
+5. Check `compare/index.html` against the makers’ current pages, and change its “Last reviewed” date. Use the current version of EverySlide.
+6. The lecture totals on the home page come from a run of one version with default Automatic settings. If you run it again, change every figure, the version and the date together.
+7. If the screens changed, capture the screenshots again on a Mac.
 
 ## Deployment and maintenance
 
@@ -32,4 +34,4 @@ GitHub Pages serves the root of the main branch (no Jekyll build). All 37 guide 
 
 Once the custom domain is verified and HTTPS works, update legacy website links and page-level canonicals/redirects to the corresponding new URLs. Do not alter the parent Open UX Tools site or the native Mac update feed. Submit the dedicated sitemap through Google Search Console and Bing Webmaster Tools.
 
-Visual styles and documentation are copied from Open UX Tools under CC BY 4.0 (LICENSE-DOCS); upstream software remains GPL-3.0. Atkinson Hyperlegible Next is distributed with its SIL Open Font License in fonts/OFL.txt. The slides and app screens on the home page are real captures of EverySlide, made in December 2026 with one of the author's own lectures (large videos removed). Web images are in `screenshots/case-study/` and store images are in `screenshots/store/`. If the app changes, capture them again and do not redraw them. The lecture photograph is by Candre Mandawe on Unsplash. The knowledge centre preserves the existing attribution and editorial note.
+Visual styles and documentation are copied from Open UX Tools under CC BY 4.0 (LICENSE-DOCS); upstream software remains GPL-3.0. Atkinson Hyperlegible Next is distributed with its SIL Open Font License in fonts/OFL.txt. The app screens and lecture slides on the home page are real captures of EverySlide 1.0.13, made in December 2026 with one of the author's own lectures (large videos removed). `interview-before.webp` and `interview-after.webp` show an example slide made for the site, changed by the 1.0.15 engine with default settings and drawn with LibreOffice. Web images are in `screenshots/case-study/` and store images are in `screenshots/store/`. If the app changes, capture them again and do not redraw them. The lecture photograph is by Candre Mandawe on Unsplash. The knowledge centre preserves the existing attribution and editorial note.
