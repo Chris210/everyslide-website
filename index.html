@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EverySlide – Free PowerPoint accessibility checker for Mac</title>
-<meta name="description" content="Check PowerPoint slides against selected WCAG 2.2 criteria, apply neuroinclusive improvements and keep your files on your Mac. Free, open-source macOS app.">
+<title>EverySlide – Free PowerPoint accessibility checker</title>
+<meta name="description" content="Check PowerPoint slides against selected WCAG 2.2 criteria, apply neuroinclusive improvements and keep your files on your device. Free and open source, on the web and for Mac.">
 <meta name="color-scheme" content="light dark">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://everyslide.co.uk/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EverySlide · Open UX Tools">
-<meta property="og:title" content="EverySlide – Free PowerPoint accessibility checker for Mac">
-<meta property="og:description" content="Check PowerPoint slides against selected WCAG 2.2 criteria, apply neuroinclusive improvements and keep your files on your Mac. Free, open-source macOS app.">
+<meta property="og:title" content="EverySlide – Free PowerPoint accessibility checker">
+<meta property="og:description" content="Check PowerPoint slides against selected WCAG 2.2 criteria, apply neuroinclusive improvements and keep your files on your device. Free and open source, on the web and for Mac.">
 <meta property="og:url" content="https://everyslide.co.uk/">
 <meta property="og:image" content="https://everyslide.co.uk/social-preview-case-study.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The same slide, easier to read. A real lecture slide before and after EverySlide.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="EverySlide – Free PowerPoint accessibility checker for Mac">
-<meta name="twitter:description" content="Check PowerPoint slides against selected WCAG 2.2 criteria, apply neuroinclusive improvements and keep your files on your Mac. Free, open-source macOS app.">
+<meta name="twitter:title" content="EverySlide – Free PowerPoint accessibility checker">
+<meta name="twitter:description" content="Check PowerPoint slides against selected WCAG 2.2 criteria, apply neuroinclusive improvements and keep your files on your device. Free and open source, on the web and for Mac.">
 <meta name="twitter:image" content="https://everyslide.co.uk/social-preview-case-study.png">
 <link rel="icon" href="./app-icon.png" type="image/png">
 <link rel="stylesheet" href="./marketing.css?v=20261225-2">
@@ -41,10 +41,11 @@
         <p class="es-lead">A free PowerPoint accessibility checker that helps you make presentations easier to read, navigate and understand.</p>
         <div class="es-actions">
           <a class="es-button" href="https://openuxtools.gumroad.com/l/EverySlide?utm_source=everyslide_website&amp;utm_medium=referral&amp;utm_campaign=everyslide_discovery&amp;utm_content=hero">Download for Mac</a>
+          <a class="es-button es-secondary" href="./check/">Check a deck on the web</a>
           <a class="es-text-link" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
           <a class="es-text-link es-send" href="mailto:?subject=EverySlide%20for%20Mac&amp;body=Download%20EverySlide%20on%20your%20Mac%3A%20https%3A%2F%2Feveryslide.co.uk%2F">Send the link to my Mac <span aria-hidden="true">→</span></a>
         </div>
-        <p class="es-note">Free and open source. macOS 14 or later.</p>
+        <p class="es-note">Free and open source. The app needs macOS 14 or later. The web version runs in your browser, and your slides are not uploaded.</p>
       </div>
     </div>
     <figure class="es-comparison">
@@ -127,12 +128,13 @@
 <li class="es-card es-guide-card"><h3><a href="./guides/wcag-coverage-matrix/">EverySlide WCAG 2.2 coverage matrix: checks, fixes and manual review</a></h3><p>A transparent mapping of EverySlide's 16 selected WCAG A/AA checks to supported actions and remaining author responsibilities.</p></li></ul>
   </section>
   <section class="es-container es-section es-faq" id="faq"><h2>Frequently asked questions</h2><div class="es-faq-list"><details><summary>Is EverySlide free?</summary><p>Yes. Download it free from Gumroad, or choose to contribute. The source code is licensed GPL-3.0-or-later.</p></details>
-<details><summary>What do I need to run it?</summary><p>A Mac running macOS 14 or later. EverySlide is a native macOS application, not a browser-based tool.</p></details>
-<details><summary>Which files does it support?</summary><p>PowerPoint (.pptx) is the primary format. Keynote files can be converted locally using installed Keynote. Additional supported formats require LibreOffice. Review layout and accessibility after every conversion.</p></details>
+<details><summary>What do I need to run it?</summary><p>The Mac app needs macOS 14 or later. The <a href="./check/">web version</a> needs only an up-to-date web browser.</p></details>
+<details><summary>How is the web version different from the Mac app?</summary><p>Both use the same engine to check and fix PowerPoint (.pptx) decks. The web version makes 15 of the 16 checks at level AA: it cannot look for pictures of text. It also cannot show your slides, suggest image descriptions or open Keynote files, and it works at level AA only. Open the new copy in PowerPoint and check the layout before you share it.</p></details>
+<details><summary>Which files does it support?</summary><p>PowerPoint (.pptx) is the primary format, and the only one the web version opens. In the Mac app, Keynote files can be converted locally using installed Keynote. Additional supported formats require LibreOffice. Review layout and accessibility after every conversion.</p></details>
 <details><summary>Does EverySlide guarantee WCAG compliance?</summary><p>No. It makes 16 selected checks at WCAG 2.2 level AA, or you can choose A or AAA, and offers 22 neuroinclusive adjustments. Automated checks cannot establish complete accessibility or conformance. Always review the exported deck, including with assistive technology.</p></details>
-<details><summary>Can I save a report?</summary><p>Yes. Choose HTML, CSV or PDF in Settings or when you export. The report lists what changed, what was skipped and what still needs checking. PDF reports need LibreOffice, which is free.</p></details>
+<details><summary>Can I save a report?</summary><p>Yes. The web version saves HTML and CSV reports. In the Mac app, choose HTML, CSV or PDF in Settings or when you export. The report lists what changed, what was skipped and what still needs checking. PDF reports need LibreOffice, which is free.</p></details>
 <details><summary>Are there slide templates?</summary><p>Yes. Nine free templates are on the <a href="./resources/">Resources page</a>. In the app, choose Tools › Download Slide Templates.</p></details>
-<details><summary>Are my slides uploaded?</summary><p>Core checking and improvement happen on your Mac. Suggestions from Apple Intelligence use only the on-device model. From version 1.0.13 they are off by default. Separately, Apple's Writing Tools are off by default; if you enable them, selected text may be sent to Apple's cloud or ChatGPT depending on your settings. Your original presentation is preserved.</p></details>
+<details><summary>Are my slides uploaded?</summary><p>No. The web version checks and changes your deck inside your browser. In the Mac app, core checking and improvement happen on your Mac. Suggestions from Apple Intelligence use only the on-device model. From version 1.0.13 they are off by default. Separately, Apple's Writing Tools are off by default; if you enable them, selected text may be sent to Apple's cloud or ChatGPT depending on your settings. Your original presentation is preserved.</p></details>
 <details><summary>Can I contribute or report a problem?</summary><p>Yes. <a href="https://github.com/Chris210/OpenUXTools/issues">Report issues on GitHub</a> or view the <a href="https://github.com/Chris210/OpenUXTools/tree/main/tools/accessible-slides">technical documentation and source code</a>.</p></details></div></section>
 
   <section class="es-container es-final">

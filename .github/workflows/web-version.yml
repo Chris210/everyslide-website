@@ -1,0 +1,57 @@
+# Keeps check/ in step with the EverySlide engine and web version in
+# OpenUXTools. A build that fails its checks is never published.
+name: Update the web version
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: web-version
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: website
+      - uses: actions/checkout@v7
+        with:
+          repository: Chris210/OpenUXTools
+          ref: main
+          path: source
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: source/.nvmrc
+      - name: Check and build
+        working-directory: source
+        run: |
+          npm ci
+          npm run check
+          npm test --workspace tools/accessible-slides
+          npm test --workspace tools/everyslide-web
+          npm run build --workspace tools/everyslide-web
+      - name: Publish if it has changed
+        working-directory: website
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rsync -a --delete ../source/tools/everyslide-web/dist/ check/
+          git add check
+          if git diff --cached --quiet; then
+            echo 'Already up to date.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update the web version to OpenUXTools $(git -C ../source rev-parse --short HEAD)"
+          git push
+          # A push made with this token does not start a Pages build by itself.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
