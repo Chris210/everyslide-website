@@ -79,7 +79,6 @@
 .es-home .es-hero h1{font-size:clamp(3.1rem,4.9vw,4.75rem);line-height:1.02;letter-spacing:-.05em;margin:0;font-weight:680}
 .es-hero-intro{padding-bottom:.12rem}
 .es-hero-intro .es-lead{font-size:clamp(1.24rem,2vw,1.55rem);color:var(--es-text);max-width:34ch;margin:0}
-.es-hero-intro .es-note{margin:0}
 .es-comparison{margin:0}
 .es-stage{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--es-column-gap);padding:clamp(1.5rem,4vw,3.75rem);background:radial-gradient(ellipse at 76% 100%,#293b6b 0%,#172238 39%,#111622 80%);border-radius:1.8rem;isolation:isolate;overflow:hidden}
 .es-stage-item{min-width:0}
@@ -308,7 +307,7 @@ h2 .es-stat{font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:-.0
  .es-header-inner{gap:.5rem 1rem}
  .es-home .es-hero h1{font-size:clamp(2.7rem,5.2vw,3.4rem)}
  .es-page .es-list{grid-template-columns:repeat(2,minmax(0,1fr))}
- .es-hero-heading{row-gap:.9rem;align-items:start}
+ .es-hero-heading{row-gap:.9rem}
  .es-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:50rem){
@@ -335,7 +334,6 @@ h2 .es-stat{font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:-.0
 }
 @media(max-width:37rem){
  .es-page .es-send{display:inline-flex}
- .es-page .es-see{display:none}
  /* Stacked buttons start with the main one. The buttons do not depend on each other, so their order carries no meaning. */
  .es-not-mac .es-actions .es-web{order:-1}
  .es-split,.es-prose .es-split{grid-template-columns:1fr}
