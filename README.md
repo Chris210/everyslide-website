@@ -1,8 +1,16 @@
 # EverySlide website
 
-Official marketing site and presentation accessibility knowledge centre for the free, open-source native macOS app EverySlide. Production: [everyslide.co.uk](https://everyslide.co.uk/).
+Official marketing site and presentation accessibility knowledge centre for EverySlide, the free, open-source accessibility checker for PowerPoint, and home of its web version. Production: [everyslide.co.uk](https://everyslide.co.uk/).
 
-This is a static site only, not a browser-based accessibility checker. The app and release feed stay in [OpenUXTools](https://github.com/Chris210/OpenUXTools/tree/main/tools/accessible-slides); do not move the [release/update URL](https://chris210.github.io/OpenUXTools/updates/every-slide/).
+This is a static site. The app and release feed stay in [OpenUXTools](https://github.com/Chris210/OpenUXTools/tree/main/tools/accessible-slides); do not move the [release/update URL](https://chris210.github.io/OpenUXTools/updates/every-slide/).
+
+## Web version
+
+`check/` is the built web version of EverySlide. Do not edit it here. Its source is [`tools/everyslide-web`](https://github.com/Chris210/OpenUXTools/tree/main/tools/everyslide-web) in OpenUXTools, and it uses the same engine as the Mac app.
+
+The workflow `.github/workflows/web-version.yml` runs once a day. It builds the web version from OpenUXTools `main`, runs its checks, and publishes the result here if anything has changed. To publish sooner, open **Actions › Update the web version › Run workflow**. To stop automatic updates, disable that workflow.
+
+If the web version gains or loses a feature, update the FAQ in `index.html` and `privacy/index.html` too.
 
 ## Slide templates
 

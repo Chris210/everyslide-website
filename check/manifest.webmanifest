@@ -1,0 +1,20 @@
+{
+  "name": "EverySlide on the web",
+  "short_name": "EverySlide",
+  "description": "Check a PowerPoint deck, fix common accessibility problems and download a new copy.",
+  "lang": "en-GB",
+  "dir": "ltr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#faf8f3",
+  "theme_color": "#1f56a8",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
