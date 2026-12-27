@@ -1,7 +1,7 @@
 {
   "name": "EverySlide on the web",
   "short_name": "EverySlide",
-  "description": "Check a PowerPoint deck, fix common accessibility problems and download a new copy.",
+  "description": "Check a presentation, fix common accessibility problems and download a new copy.",
   "lang": "en-GB",
   "dir": "ltr",
   "start_url": ".",
