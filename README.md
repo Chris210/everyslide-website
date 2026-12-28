@@ -1,6 +1,6 @@
 # EverySlide website
 
-Official marketing site and presentation accessibility knowledge centre for EverySlide, the free, open-source accessibility checker for PowerPoint, and home of its web version. Production: [everyslide.co.uk](https://everyslide.co.uk/).
+Official marketing site and presentation accessibility knowledge centre for EverySlide, the free, open-source accessibility checker for slide decks, and home of its web version. Production: [everyslide.co.uk](https://everyslide.co.uk/).
 
 This is a static site. The app and release feed stay in [OpenUXTools](https://github.com/Chris210/OpenUXTools/tree/main/tools/accessible-slides); do not move the [release/update URL](https://chris210.github.io/OpenUXTools/updates/every-slide/).
 
