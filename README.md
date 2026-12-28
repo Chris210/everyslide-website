@@ -14,7 +14,15 @@ If the web version gains or loses a feature, update the FAQ in `index.html` and 
 
 ## Navigation
 
-There is no build step, so the top bar and footer are repeated in every `index.html`. Change them in all of them together. The top bar has two buttons: **Check a deck** (`check/`) and **Download for Mac**. Download is the solid button on a Mac. `platform.js` adds `es-not-mac` to every other device, and `marketing.css` then makes Check a deck the solid one. The same pair, `es-web` and `es-mac`, is in the last panel of the home page and at the end of each guide and the Compare page.
+There is no build step, so the top bar and footer are repeated in every `index.html`. Change them in all of them together. The top bar has two buttons: **Check a deck** (`check/`) and **Download for Mac**. Download is the solid button on a Mac. `platform.js` adds `es-not-mac` to every other device, and `marketing.css` then makes Check a deck the solid one. The same pair, `es-web` and `es-mac`, is in the last panel of the home page and at the end of each guide and the Compare page. On phones, `platform.js` adds a Menu button that shows and hides the links; without JavaScript the links stay in view.
+
+When you change `marketing.css` or `platform.js`, change the `?v=` value on both links in every page, so that browsers fetch the new files.
+
+## Look
+
+Ink means before and blue means after, as in the app icon: use the split `es-stage` panel for before and after pictures. Headings and text both use Atkinson Hyperlegible Next. All greys share one blue hue with the web version.
+
+On the home page, each reading order list is laid out like its slide. `listen.js` reads it aloud with a voice stored on the visitor's device. If there is no such voice, the Listen buttons stay hidden.
 
 ## Slide templates
 
