@@ -297,8 +297,8 @@ h2 .es-stat{font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:0}
 .es-page .es-compare-heading{font-size:clamp(1.8rem,3vw,2.65rem);margin-top:2.5rem}
 .es-compare-prose h2,.es-compare-choose h2{font-size:clamp(1.8rem,3vw,2.65rem);margin-top:3.5rem}
 
-/* The six links and two buttons no longer fit on one line, so the links move below. */
-@media(max-width:73rem){
+/* The seven links and two buttons no longer fit on one line, so the links move below. */
+@media(max-width:78rem){
  .es-header{position:static}
  .es-header-inner{flex-wrap:wrap;justify-content:space-between}
  .es-header nav{order:3;flex-basis:100%;justify-content:flex-start;gap:.1rem .65rem}
@@ -422,3 +422,37 @@ h2 .es-stat{font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:0}
  .es-prose h2{break-after:avoid}
  .es-prose a{color:black!important}
 }
+
+/* Support page. The amounts are radio buttons in a plain GET form, so it works without JavaScript. */
+.es-support-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26rem);gap:2rem var(--es-column-gap);align-items:center;padding-block:clamp(1.75rem,4vw,3rem) clamp(2.5rem,5vw,4rem)}
+.es-support-hero h1{font-size:clamp(2.5rem,4.8vw,4.2rem);margin-bottom:1.75rem}
+.es-support-hero h2{font-size:1.5rem}
+.es-support-ask{font-weight:700;font-size:1.25rem;line-height:1.45;margin-top:1.75rem}
+.es-portrait{display:block;width:100%;height:auto;border-radius:1.4rem}
+.es-contribute{background:var(--es-tint)}
+.es-contribute-inner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem var(--es-column-gap);align-items:center}
+.es-thanks{margin-top:2.5rem}
+.es-give fieldset{border:0;margin:0;padding:0;min-width:0}
+.es-give legend{padding:0;font-size:1.35rem;font-weight:750}
+.es-give .es-button{width:100%;font-family:inherit;cursor:pointer}
+.es-give .es-note{margin:1rem 0 0}
+.es-amounts{--gap:.6rem;position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap);margin-bottom:1.25rem}
+.es-amounts input{position:absolute;opacity:0;width:1px;height:1px}
+.es-amounts label{position:relative;display:flex;align-items:center;justify-content:center;min-height:54px;border:1px solid var(--es-border);border-radius:.6rem;font-weight:700;cursor:pointer}
+.es-amounts input:checked+label{color:var(--es-accent);border-color:transparent}
+.es-amounts input:focus-visible+label{outline:3px solid var(--es-focus);outline-offset:3px}
+/* Tap pill glide: one highlight slides to the chosen amount. */
+.es-amounts::before{content:"";position:absolute;top:0;bottom:0;left:0;width:calc((100% - 3*var(--gap))/4);border:2px solid var(--es-accent);border-radius:.6rem;background:var(--es-tint);transform:translateX(calc(var(--i,1)*(100% + var(--gap))));transition:transform var(--oux-duration-base) var(--oux-easing)}
+.es-amounts:has(#amount-0:checked){--i:0}
+.es-amounts:has(#amount-2:checked){--i:2}
+.es-amounts:has(#amount-3:checked){--i:3}
+.es-funds{background:var(--es-surface)}
+.es-funds .es-list>div{border-top:3px solid var(--es-accent)}
+.es-ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem var(--es-column-gap);margin-top:2rem}
+.es-ways p{color:var(--es-muted)}
+@media(max-width:50rem){
+ .es-support-hero,.es-contribute-inner,.es-ways{grid-template-columns:1fr}
+ .es-portrait{max-width:26rem}
+}
+@media(forced-colors:active){.es-amounts::before{border-color:Highlight}}
+@media(max-width:24rem){.es-give .es-button{padding-inline:.5rem;font-size:1rem;white-space:nowrap}}

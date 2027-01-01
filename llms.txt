@@ -6,6 +6,7 @@
 - [EverySlide, PowerPoint’s checker and Grackle Office compared](https://everyslide.co.uk/compare/): price, platforms, fixes, reading order, neuroinclusive changes, privacy and sources
 - [EverySlide on the web](https://everyslide.co.uk/check/)
 - [Download EverySlide for Mac](https://openuxtools.gumroad.com/l/EverySlide)
+- [Support EverySlide](https://everyslide.co.uk/support/): optional one-off contribution, sharing and sponsorship
 - [Source and documented capabilities](https://github.com/Chris210/OpenUXTools/tree/main/tools/accessible-slides)
 - [Resources: nine free slide templates](https://everyslide.co.uk/resources/): .pptx and .odp, designed to WCAG 2.2 AAA, CC BY-NC 4.0
 - [Guide collection](https://everyslide.co.uk/guides/)
