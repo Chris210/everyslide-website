@@ -80,10 +80,12 @@
 .es-section-heading .es-text-link{margin-top:.75rem}
 
 .es-hero{padding-block:clamp(1.75rem,3vw,2.75rem) clamp(1.75rem,4vw,3.5rem)}
-.es-hero-heading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem var(--es-column-gap);align-items:end;margin-bottom:2.6rem}
+.es-hero-heading{text-align:center;margin-bottom:1.75rem}
+.es-page .es-hero-heading p{margin-inline:auto}
 .es-home .es-hero h1{font-size:clamp(3.1rem,4.9vw,4.75rem);line-height:1.06;letter-spacing:-.025em;margin:0;font-weight:800}
-.es-hero-intro{padding-bottom:.12rem}
-.es-hero-intro .es-lead{font-size:clamp(1.24rem,2vw,1.55rem);color:var(--es-text);max-width:34ch;margin:0}
+.es-hero-heading .es-lead{font-size:clamp(1.15rem,1.7vw,1.4rem);color:var(--es-text);max-width:52ch;margin-top:.9rem}
+.es-hero-heading .es-actions{justify-content:center;margin-block:1.25rem 0}
+.es-not-mac .es-hero-heading .es-web{order:-1}
 .es-comparison{margin:0}
 /* Ink is before, blue is after: the two halves of the app icon. The edge falls in the gap between the slides. */
 .es-stage{--es-split:94deg,var(--es-ink) calc(50% - 1px),#2054b6 50%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--es-column-gap);padding:clamp(1.5rem,4vw,3.75rem);background:linear-gradient(var(--es-split));border-radius:1.8rem;overflow:hidden}
@@ -309,11 +311,10 @@ h2 .es-stat{font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:0}
  .es-header-inner{gap:.5rem 1rem}
  .es-home .es-hero h1{font-size:clamp(2.7rem,5.2vw,3.4rem)}
  .es-page .es-list{grid-template-columns:repeat(2,minmax(0,1fr))}
- .es-hero-heading{row-gap:.9rem}
  .es-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:50rem){
- .es-hero-heading,.es-section-heading,.es-neuro-panel,.es-privacy,.es-final-inner,.es-tables{grid-template-columns:1fr;gap:1.25rem}
+ .es-section-heading,.es-neuro-panel,.es-privacy,.es-final-inner,.es-tables{grid-template-columns:1fr;gap:1.25rem}
  .es-home .es-hero h1{font-size:clamp(2.7rem,7.6vw,4rem)}
  .es-tables{gap:2.5rem}
  /* Stack the comparison so no tool is hidden off screen. Roles in the HTML keep it a table for screen readers. */
@@ -326,8 +327,6 @@ h2 .es-stat{font-size:clamp(4rem,6.5vw,5.75rem);line-height:1;letter-spacing:0}
  .es-compare-table td{border:0;padding:.45rem 0}
  .es-compare-table td:before{content:attr(data-label);display:block;color:var(--es-muted);font-size:.95rem;font-weight:700}
  .es-rows>div{grid-template-columns:1fr}
- .es-hero-heading{margin-bottom:2rem}
- .es-hero-intro .es-lead{max-width:42ch}
  .es-faq{grid-template-columns:1fr}
  .es-stage{gap:1.2rem;padding:1.5rem}
  .es-steps{gap:1.5rem}
